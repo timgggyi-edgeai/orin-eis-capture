@@ -1,0 +1,28 @@
+# Build & Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Media & heavy telemetry (keep small synthetic fixtures only)
+*.mp4
+*.avi
+*.mkv
+*.raw
+*.bag
+*.db3
+*.mcap
+*.parquet
+
+# Runtime logs & local bench dumps
+logs/
+/tmp/
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
